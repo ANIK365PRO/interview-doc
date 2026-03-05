@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INTERVIEW DOC</title>
+
+    <!-- daisyui and tailwind cdn  -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <link rel="stylesheet" href="./tailwind.css">
+</head>
+<body class="container mx-auto bg-base-200">
+    <!-- for nav bar  -->
+    <header class="sticky top-0 z-10">
+         <div class="navbar bg-base-100 shadow-sm">
+        <div class="navbar-start">
+            <div class="dropdown">
+                <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" /> </svg>
+                </div>
+                <ul
+                     tabindex="-1"
+                     class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+                    <li><a>Item 1</a></li>
+                    <li>
+                     <a>Parent</a>
+                    <ul class="p-2">
+                        <li><a>Submenu 1</a></li>
+                        <li><a>Submenu 2</a></li>
+                    </ul>
+                    </li>
+                     <li><a>Item 3</a></li>
+                </ul>
+            </div>
+            <a class="btn btn-ghost text-xl">INTERVIEW DOC</a>
+    </div>
+        <div class="navbar-center hidden lg:flex">
+            <ul class="menu menu-horizontal px-1">
+                <li><a>Item 1</a></li>
+                <li>
+                 <details>
+                <summary>Parent</summary>
+                <ul class="p-2 bg-base-100 w-40 z-1">
+                     <li><a>Submenu 1</a></li>
+                    <li><a>Submenu 2</a></li>
+                </ul>
+                </details>
+                </li>
+                <li><a>Item 3</a></li>
+            </ul>
+        </div>
+        <div class="navbar-end">
+        <a class="btn">Button</a>
+        </div>
+    </div>
+    </header>
+
+<!-- for banner section  -->
+    <div>
+        <p>
+            📌 Milestone-05 Cheatsheet
+এই Cheatsheet টা দেওয়া মানে এই না যে
+আমরা তোমাদের হাতে পুরো details notes ধরিয়ে দিচ্ছি ❌
+
+🎯 কীভাবে ব্যবহার করবে?
+১. পড়ো, মুখস্থ করো না - বোঝো!
+প্রথমে একবার চিটশিটটা শুরু থেকে শেষ পড়ে ফেলো। লক্ষ্য থাকবে মুখস্থ করা না, বোঝা। var আর let এর পার্থক্য কী? === কেন == এর চেয়ে ভালো? লক্ষ্য করো '👉' চিহ্নওয়ালা লাইনগুলো, সেখানে বলা আছে কেন এটা দরকারী। এই "কেন" টা বোঝাই মূল ব্যাপার।
+২. কোড করার সময় পাশে রাখো (Your Coding Buddy)
+এটাই সবচেয়ে গুরুত্বপূর্ণ স্টেপ। যখন তুমি কোড করবে, এই চিটশিটটা তোমার পাশে রাখবে (স্ক্রিনে বা প্রিন্ট করে)।
+অ্যারে থেকে ডাটা বের করতে গিয়ে আটকে গেছে? Array Power Methods দেখে নাও।
+API থেকে ডাটা আনতে ভুল হচ্ছে? Fetch API আর Async/Await সেকশন একবার দেখে নাও।
+অবজেক্ট থেকে ভ্যালু বের করতে গিয়ে কোডটা বড় হয়ে যাচ্ছে? Destructuring এর উদাহরণটা দেখো।
+
+৩. The "Why This?" Game
+চিটশিট থেকে যেকোনো একটা টপিক নাও। যেমন - Closure। এবার নিজেকে প্রশ্ন করো:
+"আসলে ক্লোজার টা কী?"
+"এটা ছাড়া কি কাজ হবে না?"
+"React এ এটা কোথায় কাজে লাগে?"
+এভাবে প্রশ্ন করলে তুমি গভীরে যাবে আর বিষয়টা আর ভুলবে না।
+
+৪. ছোট ছোট প্রজেক্ট বানাও (Build, Build, Build!)
+চিটশিটের শেষে তুমি পারবে— লেখা আছে, তাই না? সেটাই তোমার প্রজেক্ট লিস্ট!
+সার্চ ইমপ্লিমেন্ট: একটা ইনপুট বক্স বানাও যেখানে লিখলে একটা লিস্ট থেকে ফলাফল ফিল্টার হবে। (লাগবে: Array Power Methods, Template String)
+ডাটা লোডার: কোনো ফ্রি API (যেমন JSONPlaceholder) থেকে ডাটা এনে পেজে দেখাও। ডাটা আসার আগে একটা স্পিনার দেখাও। (লাগবে: Fetch API, Async/Await, Optional Chaining)
+টু-ডু অ্যাপ: নতুন টাস্ক যোগ করা, মার্ক করা, ডিলিট করা - এই বেসিক কাজগুলো করো। (লাগবে: HTTP Methods, Array Power Methods, Object Destructuring)
+
+৫. ইন্টারভিউয়ের আগে ঝটপট দেখে নাও (Your Interview Secret Weapon)
+চিটশিটে 📌 Interview favourite question লেখা আছে, এগুলো তোমার জন্য সোনার হরিণ। ইন্টারভিউয়ের আগে ১০ মিনিট এই অংশগুলো দেখলে তোমার আত্মবিশ্বাস দ্বিগুণ হয়ে যাবে। যেমন: null vs undefined, == vs ===, Primitive vs Non-Primitive
+
+        </p>
+    </div>
+ 
+    <h2 class="text-3xl font-bold">Importent links</h2>
+    <ol class="card card-body bg-amber-100 text-blue-600 hover:text-blue-800 text-xl">
+        <li><a href="https://docs.google.com/document/d/1FH0auaD5ppMuMRZpixt_m1OcRDgtyiLd89Tf59xGLWI/edit?fbclid=IwY2xjawQWvS5leHRuA2FlbQIxMABicmlkETFNbUx2bXJVUkZTNHgzbkVPc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHtpdE-04HqeTBnX_Gi1S5aUlI4_6lSM2Q1d--aqkKpLRB6YiSy7-Dr5m4HRk_aem_M04D9Rew29t7MONkInbqNA&tab=t.0"> Milestone-01: Can Do List</a></li>
+        <li><a href="https://docs.google.com/document/d/1fOH80ni4NreM5YDB_l5u1YzoH7LDBiQ7F8k5MgG-CM8/edit?fbclid=IwY2xjawQWvWdleHRuA2FlbQIxMABicmlkETFNbUx2bXJVUkZTNHgzbkVPc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHmMR-AIPSfw_w-l1SjlNgPBDQliSFToUTVQXBAxPSP9tdW51_U03LsAvtTap_aem_-yDwvfsI0S5jnCTkfqJVcw&tab=t.0">Milestone 02: Can Do List</a></li>
+        <li><a href="https://docs.google.com/document/d/1mgI-qj0fIzc--0TwWQnxNLujMtQhMvtWWkZc9jFH700/edit?fbclid=IwY2xjawQWvZFleHRuA2FlbQIxMABicmlkETFNbUx2bXJVUkZTNHgzbkVPc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHlwbkahnQV22BIjicmp4Q8kY_UlDt01s0Lv_XYiJb_vBaxxpPL3ixO1VT-3f_aem_2KOyENH4P9W_A0KKEe9TXg&tab=t.0"></a> Milestone 03: Can Do List</li>
+        <li><a href="https://docs.google.com/document/d/1uMrFR47X4dfPkgsspRWlwTeFaOEo0OXcvHuvREwEHKY/edit?fbclid=IwY2xjawQWvbVleHRuA2FlbQIxMABicmlkETFNbUx2bXJVUkZTNHgzbkVPc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHjU6ychVSSt6hTJkj7e0O5j8gxzPprLYnsbLklly0ASWBhZHdvNg4om0pVmV_aem_AueJcBvBvJHTLtoRMnMIew&tab=t.0"></a></li>
+        <li><a href=""> Milestone 04: Can Do List</a></li>
+        <li><a href="https://docs.google.com/document/d/1hF4J7ja15qDs2ZJty7fa4iO45bBR_Nx7daMhM0ze9HQ/edit?fbclid=IwY2xjawQWveJleHRuA2FlbQIxMABicmlkETFNbUx2bXJVUkZTNHgzbkVPc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHjU6ychVSSt6hTJkj7e0O5j8gxzPprLYnsbLklly0ASWBhZHdvNg4om0pVmV_aem_AueJcBvBvJHTLtoRMnMIew&pli=1&tab=t.0#heading=h.sf0swj5ambq"> Milestone 05: Can Do List</a></li>
+        <br>
+        <li><a href="https://docs.google.com/document/d/1wpfcVo5OEH6WzV1-s06oJboJYeQhtOb4KgVWzB3aP4E/edit?fbclid=IwY2xjawQWtldleHRuA2FlbQIxMABicmlkETFEMGZHbVB5VFUxNEtiNXY5c3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHmO8h_kzx1jULOgXY2iB-L0JrGavQg3_3dEP536wHtMosZ2iiowJVeEikuid_aem_CS6jj8r90WJSAxbbGDD3RQ&tab=t.0">Milestone-05 Cheatsheet</a></li>
+    </ol>
+</body>
+</html>
